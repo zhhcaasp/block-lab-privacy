@@ -138,4 +138,4 @@ Any updated version will be posted on this page with a revised effective date. C
 
 If you have questions, requests, or concerns about this Privacy Policy, contact:
 
-**Email:** YOUR_EMAIL@example.com
+**Email:** khbycj@gmail.com
